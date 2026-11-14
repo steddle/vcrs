@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.2.0-beta.1] - 2026-11-14
 
 **Changed**
 - A SHA-256 value is a fingerprint, and every member that holds one is named `fingerprint` (core 3, 5, 11.3, 11.4). Core 3 defines the term, and core 11.3 is titled 'Canonical form and fingerprints'. The renamed members:
