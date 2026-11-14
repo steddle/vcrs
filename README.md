@@ -38,7 +38,7 @@ The [self-assessment](checklist/self-assessment.md) is the same list as question
 - [`core.md`](core.md): the core, the same in every jurisdiction
 - [`annexes/`](annexes): one annex per jurisdiction, as markdown and as JSON, and the [template](annexes/_template.md) a new one follows
 - [`schema/`](schema): the facts export, one record, and the conformance statement, in JSON Schema 2020-12
-- [`vectors/`](vectors): records with the grade they must get, its reasons and the record's digest; any implementation in any language is checked against them
+- [`vectors/`](vectors): records with the grade they must get, its reasons and the record's fingerprint; any implementation in any language is checked against them
 - [`checklist/`](checklist), [`templates/`](templates): for a board applying it by hand
 - The example register, fictional, its timestamp included: its records ([`records.csv`](templates/records.csv)) and facts ([`register.json`](templates/register.json)), the same as one JSON export ([`export.json`](templates/export.json)), its manifest ([`manifest.json`](templates/manifest.json)), an inclusion proof that holds ([`proof.json`](templates/proof.json)) and one altered that does not ([`proof-altered.json`](templates/proof-altered.json)), a draft statement ([`statement-draft.json`](templates/statement-draft.json)), [its conformance statement](templates/conformance-statement-example.md), and every outcome a check must give ([`expected.json`](templates/expected.json))
 
@@ -61,7 +61,7 @@ The core's residence rule (4.6) follows the Representative Actions Directive, so
 
 ## Citing
 
-'VCRS 0.1.0-beta.5, core and Annex NL, <https://vcrs.org/v/0.1.0-beta.5>'. A released version stays unchanged at its own address, as core section 13 sets out. [The governance](GOVERNANCE.md) says how versions are released and how to comment.
+'VCRS 0.2.0-beta.1, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out. [The governance](GOVERNANCE.md) says how versions are released and how to comment.
 
 ## Changelog
 

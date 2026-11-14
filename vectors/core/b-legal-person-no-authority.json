@@ -47,6 +47,6 @@
         "reasons": [
             "authority_not_checked"
         ],
-        "digest": "sha256:f0fde3a70f1c3a93a0bf2b8432bd3543955fe12d8658f1df3673b70d4ab58cb6"
+        "fingerprint": "sha256:f0fde3a70f1c3a93a0bf2b8432bd3543955fe12d8658f1df3673b70d4ab58cb6"
     }
 }

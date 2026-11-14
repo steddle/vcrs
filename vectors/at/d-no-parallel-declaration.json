@@ -49,6 +49,6 @@
         "reasons": [
             "no_parallel_declaration"
         ],
-        "digest": "sha256:2e9d81faaaa3ed8882b24f085f02ad1da2818321fdb106a2fbe7219fb5b0758b"
+        "fingerprint": "sha256:2e9d81faaaa3ed8882b24f085f02ad1da2818321fdb106a2fbe7219fb5b0758b"
     }
 }

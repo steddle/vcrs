@@ -1,5 +1,23 @@
 # Changelog
 
+## [Unreleased]
+
+**Changed**
+- A SHA-256 value is a fingerprint, and every member that holds one is named `fingerprint` (core 3, 5, 11.3, 11.4). Core 3 defines the term, and core 11.3 is titled 'Canonical form and fingerprints'. The renamed members:
+  - a record's `digest`, which its canonical form still leaves out, becomes `fingerprint`;
+  - `membership.evidence[].digest` becomes `membership.evidence[].fingerprint`;
+  - `flows[].capture.digest` becomes `flows[].capture.fingerprint`;
+  - `terms[].digest` becomes `terms[].fingerprint`;
+  - the `digest` column of `records.csv` becomes `fingerprint`;
+  - a vector's `expected.digest` becomes `expected.fingerprint`, and so does each record's `digest` in `templates/expected.json`.
+- The findings of core 11.6 follow: `digest_differs` becomes `fingerprint_differs`, `flow_without_digest` becomes `flow_without_fingerprint`, `terms_without_digest` becomes `terms_without_fingerprint` and `record_without_digest` becomes `record_without_fingerprint`.
+- The schemas name their pattern for a SHA-256 value `fingerprint` (`$defs/fingerprint`).
+
+**Migrating an export from 0.1.0-beta.5**
+- Rename each member above from `digest` to `fingerprint`, and set `vcrs` to `0.2.0-beta.1`.
+- Compute again the fingerprint of every record with evidence, since the evidence's member is part of its canonical form; a record without evidence keeps its value.
+- Compute the root and the manifest again, and anchor the manifest.
+
 ## [0.1.0-beta.5] - 2026-10-27
 
 **Added**

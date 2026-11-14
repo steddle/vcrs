@@ -44,6 +44,6 @@
         "reasons": [
             "not_active"
         ],
-        "digest": "sha256:d4eeba76a074e224c24dfae3d8401223b4bc62ee0b7f22e5ae1b5630bf5c7ebc"
+        "fingerprint": "sha256:d4eeba76a074e224c24dfae3d8401223b4bc62ee0b7f22e5ae1b5630bf5c7ebc"
     }
 }

@@ -39,6 +39,6 @@
         "reasons": [
             "duplicate"
         ],
-        "digest": "sha256:9590d37f1a82e1e6e9bde9e7646eb381c49d04842175fd589d1fa5b861028fdf"
+        "fingerprint": "sha256:9590d37f1a82e1e6e9bde9e7646eb381c49d04842175fd589d1fa5b861028fdf"
     }
 }

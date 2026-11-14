@@ -43,6 +43,6 @@
             "no_name",
             "unconfirmed_contact"
         ],
-        "digest": "sha256:694662e70740f00867926ef57e5e0078e3f8e362b8d2e9dd37e096a5e79cddda"
+        "fingerprint": "sha256:694662e70740f00867926ef57e5e0078e3f8e362b8d2e9dd37e096a5e79cddda"
     }
 }

@@ -1,8 +1,8 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://vcrs.org/schema/0.1.0-beta.5/conformance.schema.json",
+    "$id": "https://vcrs.org/schema/0.2.0-beta.1/conformance.schema.json",
     "title": "VCRS conformance statement",
-    "description": "The one-page statement a representative publishes when it claims a level (VCRS 0.1.0-beta.5, section 11.2). No personal data.",
+    "description": "The one-page statement a representative publishes when it claims a level (VCRS 0.2.0-beta.1, section 11.2). No personal data.",
     "type": "object",
     "required": [
         "vcrs",
@@ -24,7 +24,7 @@
     "additionalProperties": false,
     "properties": {
         "vcrs": {
-            "const": "0.1.0-beta.5"
+            "const": "0.2.0-beta.1"
         },
         "annex": {
             "type": "string",
@@ -227,7 +227,7 @@
                     "pattern": "^sha256:[0-9a-f]{64}$"
                 },
                 "manifest": {
-                    "description": "The digest of the manifest that commits to the root and to the export's context, which is what the anchor fixes in time (section 5.4).",
+                    "description": "The fingerprint of the manifest that commits to the root and to the export's context, which is what the anchor fixes in time (section 5.4).",
                     "type": "string",
                     "pattern": "^sha256:[0-9a-f]{64}$"
                 },

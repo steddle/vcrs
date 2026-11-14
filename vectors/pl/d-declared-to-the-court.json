@@ -49,6 +49,6 @@
         "reasons": [
             "not_opted_in"
         ],
-        "digest": "sha256:2cfbad2e18028ccea708ea5db5c489eb5129759e8c0bce121cdddf5d6eb43449"
+        "fingerprint": "sha256:2cfbad2e18028ccea708ea5db5c489eb5129759e8c0bce121cdddf5d6eb43449"
     }
 }

@@ -1,6 +1,6 @@
 # Verified Claimant Register Standard: core
 
-VCRS 0.1.0-beta.5, core. Draft for consultation. Not legal advice.
+VCRS 0.2.0-beta.1, core. Draft for consultation. Not legal advice.
 
 ## 1. Purpose and scope
 
@@ -32,8 +32,9 @@ An annex may add Required items and tighten a grade. It never loosens the core.
 - **Grade**: how well one record is shown to be a real, distinct, informed member of the class (section 4).
 - **Coverage**: the number of active records at or above a grade, divided by the denominator (section 6).
 - **Reference date**: the date at which the register is measured.
-- **Snapshot**: the register's state at the reference date, fixed by a digest (section 5.4).
-- **Manifest**: the facts export with its records replaced by their number and the snapshot root, and without its anchor: one digest over the records and everything that grades them, which is what is anchored in time (section 5.4).
+- **Fingerprint**: SHA-256 over a document or a canonical form, written `sha256:` followed by 64 lowercase hexadecimal characters (section 11.3).
+- **Snapshot**: the register's state at the reference date, fixed by its root (section 5.4).
+- **Manifest**: the facts export with its records replaced by their number and the snapshot root, and without its anchor: one fingerprint over the records and everything that grades them, which is what is anchored in time (section 5.4).
 - **Auditor**: an independent professional who checks the register (section 8).
 - **Facts export**: the register in the open format of section 11, holding the facts that set each grade and no more personal data than those facts need.
 
@@ -73,7 +74,7 @@ A distinct, named person who confirmed a contact channel and joined through an i
 
 Grade C, and class membership rests on evidence:
 
-- **Supplied**: a document or data point the person provided that places them in the class (a contract, an invoice, an account record, a registration certificate), stored with its digest.
+- **Supplied**: a document or data point the person provided that places them in the class (a contract, an invoice, an account record, a registration certificate), stored with its fingerprint.
 - **Checked**: a check against a source outside the person: a public register, a third party's record, or the defendant's own data where it is available.
 
 The record must state that the evidence places the person inside the class definition.
@@ -114,24 +115,24 @@ Each record and each document can be traced to where it came from and shown to b
 
 ### 5.2 Terms
 
-Each record names the version of the terms the person accepted. Each terms version is stored with its digest.
+Each record names the version of the terms the person accepted. Each terms version is stored with its fingerprint.
 
 ### 5.3 Records and evidence
 
-- Each record has a digest: SHA-256 over the record in its canonical form (section 11.3).
-- Each evidence document is stored with its SHA-256 digest, and the record names it.
+- Each record has a fingerprint: SHA-256 over the record in its canonical form (section 11.3).
+- Each evidence document is stored with its fingerprint, and the record names it.
 - Every change to a record is logged: what changed, when, by whom, and why. The log is append-only.
 
 ### 5.4 The snapshot
 
 At each reference date the operator fixes the register's state:
 
-1. List every record as its identifier and its digest, separated by a space, one line per record, ordered by identifier in byte order.
+1. List every record as its identifier and its fingerprint, separated by a space, one line per record, ordered by identifier in byte order.
 2. The snapshot root is the Merkle Tree Hash of RFC 9162 (Certificate Transparency Version 2.0), section 2.1.1, with SHA-256, over those lines in that order: each line, in UTF-8 and without its line break, is one entry.
-3. Fix the manifest: the facts export without its anchor, its records replaced by their number and the snapshot root (`records`: `count` and `root`). Its digest is SHA-256 over its canonical form (11.3). It commits to the records and to everything that grades them: the reference date, the annex, the action, the class, the denominator, the flow versions and the opt-in terms.
-4. Anchor the manifest's digest in time, on or after the reference date, by a notary, a qualified electronic timestamp under eIDAS, or a public timestamp such as OpenTimestamps.
+3. Fix the manifest: the facts export without its anchor, its records replaced by their number and the snapshot root (`records`: `count` and `root`). Its fingerprint is SHA-256 over its canonical form (11.3). It commits to the records and to everything that grades them: the reference date, the annex, the action, the class, the denominator, the flow versions and the opt-in terms.
+4. Anchor the manifest's fingerprint in time, on or after the reference date, by a notary, a qualified electronic timestamp under eIDAS, or a public timestamp such as OpenTimestamps.
 
-A person can be shown their own line with its position in the list, counted from 0, the number of lines, and its inclusion proof under RFC 9162, section 2.1.3. Anyone holding the root checks from these alone, as RFC 9162, section 2.1.3.2 sets out, that the record was in the register on that date, without seeing any other line. Anyone holding the manifest checks that it names that root and gives the anchored digest, and the anchor shows the manifest existed on its day. Neither shows that the facts behind a record are true: the auditor checks those against the source records (section 8).
+A person can be shown their own line with its position in the list, counted from 0, the number of lines, and its inclusion proof under RFC 9162, section 2.1.3. Anyone holding the root checks from these alone, as RFC 9162, section 2.1.3.2 sets out, that the record was in the register on that date, without seeing any other line. Anyone holding the manifest checks that it names that root and gives the anchored fingerprint, and the anchor shows the manifest existed on its day. Neither shows that the facts behind a record are true: the auditor checks those against the source records (section 8).
 
 ## 6. Coverage
 
@@ -186,7 +187,7 @@ What the auditor does depends on the level:
 | Identified | Recompute every record's grade and the coverage at each grade from the source records, and confirm the snapshot root and the manifest |
 | Verified | The reproduction test: with read-only access to the live system and without an export from the operator, recompute the grade of every record and the coverage at each grade on the reference date, match the snapshot root and the manifest, and complete test sign-ups through each live flow version |
 
-The auditor reports under a recognised standard for agreed-upon procedures or assurance (ISRS 4400 or ISAE 3000, or their national equivalent). An agreed-upon procedures engagement reports the procedures and what they found, and gives no assurance; an assurance engagement ends in the auditor's conclusion. The report names the reference date, the snapshot root, the manifest's digest, and the figures reproduced, and the conformance statement says which of the two engagements it was.
+The auditor reports under a recognised standard for agreed-upon procedures or assurance (ISRS 4400 or ISAE 3000, or their national equivalent). An agreed-upon procedures engagement reports the procedures and what they found, and gives no assurance; an assurance engagement ends in the auditor's conclusion. The report names the reference date, the snapshot root, the manifest's fingerprint, and the figures reproduced, and the conformance statement says which of the two engagements it was.
 
 ## 9. The representative's control
 
@@ -204,9 +205,9 @@ A register claims one level. The representative chooses the level its class and 
 | | Level 1: Registered | Level 2: Identified | Level 3: Verified |
 |---|---|---|---|
 | Records counted | Grade C or better | Grade C or better, grade B reported | Grade B or better, grade A reported |
-| Flow (5.1) | Every version informs and is captured | Every version informs, captured with its digest | Every version informs, captured with its digest and witnessed by a bailiff or notary |
-| Terms (5.2) | Version per record | Version per record, with digest | Version per record, with digest |
-| Records (5.3) | Change log kept | Digest per record, change log kept | Digest per record and per document, change log kept |
+| Flow (5.1) | Every version informs and is captured | Every version informs, captured with its fingerprint | Every version informs, captured with its fingerprint and witnessed by a bailiff or notary |
+| Terms (5.2) | Version per record | Version per record, with fingerprint | Version per record, with fingerprint |
+| Records (5.3) | Change log kept | Fingerprint per record, change log kept | Fingerprint per record and per document, change log kept |
 | Snapshot (5.4) | At each reference date, anchored | At each reference date, anchored | At each reference date, anchored |
 | Coverage (6) | Denominator with source | Denominator, cross-section | Denominator, cross-section, subgroups |
 | Tested (7) | At a stated reference date | Regenerated before each hearing | Regenerated before each hearing |
@@ -223,15 +224,15 @@ The facts export is what a validator reads, what a funder or court may be shown 
 
 ### 11.2 The conformance statement
 
-A representative that claims a level publishes a one-page statement: the level, the annex, the reference date, the denominator and its source, the count and coverage at each grade, overall and per subgroup and part where the class has them, the number of records at grade C whose evidence does not establish class membership, the snapshot root, the manifest's digest and its anchor, and the auditor with the kind of engagement and the date of the report. No personal data. Until the auditor has reported, the statement is a draft and says so. `schema/conformance.schema.json` defines it.
+A representative that claims a level publishes a one-page statement: the level, the annex, the reference date, the denominator and its source, the count and coverage at each grade, overall and per subgroup and part where the class has them, the number of records at grade C whose evidence does not establish class membership, the snapshot root, the manifest's fingerprint and its anchor, and the auditor with the kind of engagement and the date of the report. No personal data. Until the auditor has reported, the statement is a draft and says so. `schema/conformance.schema.json` defines it.
 
-### 11.3 Canonical form and digests
+### 11.3 Canonical form and fingerprints
 
-An export is read as I-JSON (RFC 7493): a member name that appears twice in one object makes it invalid, since readers disagree on which value holds. A record's canonical form is its JSON under RFC 8785 (JSON Canonicalization Scheme) without its `digest` member: members sorted by their UTF-16 code units, no insignificant whitespace, UTF-8, and numbers written as RFC 8785 writes them. The manifest's canonical form is the manifest under RFC 8785. An optional member that holds nothing is left out, never written as null, so the same facts have one canonical form. Digests are SHA-256, written `sha256:` followed by 64 lowercase hexadecimal characters, and so are the snapshot root, the manifest's digest and each node of an inclusion proof (5.4).
+An export is read as I-JSON (RFC 7493): a member name that appears twice in one object makes it invalid, since readers disagree on which value holds. A record's canonical form is its JSON under RFC 8785 (JSON Canonicalization Scheme) without its `fingerprint` member: members sorted by their UTF-16 code units, no insignificant whitespace, UTF-8, and numbers written as RFC 8785 writes them. The manifest's canonical form is the manifest under RFC 8785. An optional member that holds nothing is left out, never written as null, so the same facts have one canonical form. A fingerprint is SHA-256, written `sha256:` followed by 64 lowercase hexadecimal characters, and so are the snapshot root and each node of an inclusion proof (5.4).
 
 ### 11.4 Test vectors
 
-`vectors/` holds records with the grade they must get, its reasons, and the record's digest, and for a record in more than one part of a split claim its grade and reasons in each part. A vector holds one record, the flow versions it may name (whether each informs, and from and to which day it was live), the annex, and the context it is graded in: the reference date and the action's opt-in settings, under the export's own names, with `directive` and `court_reference` for the action's. An implementation of this standard grades every vector as stated and gives every record the digest stated. The vectors are the contract; any implementation, in any language, is checked against them.
+`vectors/` holds records with the grade they must get, its reasons, and the record's fingerprint, and for a record in more than one part of a split claim its grade and reasons in each part. A vector holds one record, the flow versions it may name (whether each informs, and from and to which day it was live), the annex, and the context it is graded in: the reference date and the action's opt-in settings, under the export's own names, with `directive` and `court_reference` for the action's. An implementation of this standard grades every vector as stated and gives every record the fingerprint stated. The vectors are the contract; any implementation, in any language, is checked against them.
 
 ### 11.5 Reasons
 
@@ -261,7 +262,7 @@ A record below grade A states why it holds its grade: at grade D every rule of 4
 
 ### 11.6 Findings
 
-A validator reports four outcomes, kept apart. An export that does not match its schema, or holds a member name twice, is not valid, and nothing more is read from it. A valid export may be not consistent: it cannot be read one way, as where an identifier repeats or a record names what the export does not hold. A consistent export may not verify: what it states, a grade, a digest, the root or the manifest, is not what its facts give. An export that is not consistent, or does not verify, meets no level. Otherwise each finding withholds the level whose condition it names, and the export's conditions hold up to the highest level no finding withholds.
+A validator reports four outcomes, kept apart. An export that does not match its schema, or holds a member name twice, is not valid, and nothing more is read from it. A valid export may be not consistent: it cannot be read one way, as where an identifier repeats or a record names what the export does not hold. A consistent export may not verify: what it states, a grade, a fingerprint, the root or the manifest, is not what its facts give. An export that is not consistent, or does not verify, meets no level. Otherwise each finding withholds the level whose condition it names, and the export's conditions hold up to the highest level no finding withholds.
 
 A validator never states that a register meets a level: the auditor's check and the representative's statement establish that (sections 8 and 11.2). Each finding is a code from this table, reported with the JSON pointer of where it was found.
 
@@ -292,7 +293,7 @@ A validator never states that a register meets a level: the auditor's check and 
 | `unknown_part` | not consistent | A record belongs to, or the denominator sizes, a part the export does not state |
 | `anchored_before_reference_date` | not consistent | The anchor is dated before the reference date it fixes |
 | `grade_differs` | not verified | A record states a grade its facts do not give |
-| `digest_differs` | not verified | A record states a digest its canonical form does not give |
+| `fingerprint_differs` | not verified | A record states a fingerprint its canonical form does not give |
 | `root_differs` | not verified | The anchored root is not the root of the records |
 | `manifest_differs` | not verified | The anchored manifest is not the manifest of the export |
 | `not_anchored` | registered | The manifest is not anchored (5.4) |
@@ -300,9 +301,9 @@ A validator never states that a register meets a level: the auditor's check and 
 | `residence_unsourced` | registered | A residence the opt-in turns on has no source (4.6) |
 | `opt_in_names_other_action` | registered | An opt-in names the action otherwise than the court's reference (4.6) |
 | `part_without_denominator` | registered | A part of a split claim has no size of its own (4.6) |
-| `flow_without_digest` | identified | A captured flow version an active record names has no digest (5.1) |
-| `terms_without_digest` | identified | A terms version an active record names has no digest (5.2) |
-| `record_without_digest` | identified | A record has no digest (5.3) |
+| `flow_without_fingerprint` | identified | A captured flow version an active record names has no fingerprint (5.1) |
+| `terms_without_fingerprint` | identified | A terms version an active record names has no fingerprint (5.2) |
+| `record_without_fingerprint` | identified | A record has no fingerprint (5.3) |
 | `no_facets` | identified | The export declares no facets of the class (6.3) |
 | `facet_value_undeclared` | identified | A counted record has no declared value for a facet (6.3) |
 | `flow_not_witnessed` | verified | A flow version an active record names was not witnessed by a bailiff or notary (5.1) |
@@ -316,4 +317,4 @@ An annex follows `annexes/_template.md`: who may bring an action; who is bound a
 
 ## 13. Citing this standard
 
-Cite the version, the core and the annex, with the version's own address: 'VCRS 0.1.0-beta.5, core and Annex NL, <https://vcrs.org/v/0.1.0-beta.5>'. A released version stays unchanged at that address, so a filing cites a text that does not change. A section is cited by its number after the address: https://vcrs.org/v/0.1.0-beta.5#4.6.
+Cite the version, the core and the annex, with the version's own address: 'VCRS 0.2.0-beta.1, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.1>'. A released version stays unchanged at that address, so a filing cites a text that does not change. A section is cited by its number after the address: https://vcrs.org/v/0.2.0-beta.1#4.6.

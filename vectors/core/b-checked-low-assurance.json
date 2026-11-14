@@ -43,6 +43,6 @@
         "reasons": [
             "assurance_too_low"
         ],
-        "digest": "sha256:54515c4fb16b815b0290a1daf0ba786d739d7a01f8aaa2e3c7cdda4e25370c1f"
+        "fingerprint": "sha256:54515c4fb16b815b0290a1daf0ba786d739d7a01f8aaa2e3c7cdda4e25370c1f"
     }
 }

@@ -56,6 +56,6 @@
         "reasons": [
             "residence_unknown"
         ],
-        "digest": "sha256:61d832cee22f410ba8533d77b86acbdc8b6299f86cd49ae1236f4d5d2234a0b4"
+        "fingerprint": "sha256:61d832cee22f410ba8533d77b86acbdc8b6299f86cd49ae1236f4d5d2234a0b4"
     }
 }

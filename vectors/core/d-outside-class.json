@@ -39,6 +39,6 @@
         "reasons": [
             "outside_class"
         ],
-        "digest": "sha256:7a5b0c3e11cf53c085d00bfb56559f6ad494d48b7bb52b598b4e8f535dd1529b"
+        "fingerprint": "sha256:7a5b0c3e11cf53c085d00bfb56559f6ad494d48b7bb52b598b4e8f535dd1529b"
     }
 }

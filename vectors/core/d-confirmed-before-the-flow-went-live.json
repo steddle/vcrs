@@ -47,6 +47,6 @@
         "reasons": [
             "uninformed_flow"
         ],
-        "digest": "sha256:9ce7be2c82f93b6b0fc8562d299954fb634cb6b296e796e7500b59d9ce7895d3"
+        "fingerprint": "sha256:9ce7be2c82f93b6b0fc8562d299954fb634cb6b296e796e7500b59d9ce7895d3"
     }
 }

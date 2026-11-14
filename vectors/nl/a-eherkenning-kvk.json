@@ -55,6 +55,6 @@
     "expected": {
         "grade": "A",
         "reasons": [],
-        "digest": "sha256:81265e13c0d42a12460f4e46b72a61827c75440343d0621dbbe2be3c095bf53d"
+        "fingerprint": "sha256:81265e13c0d42a12460f4e46b72a61827c75440343d0621dbbe2be3c095bf53d"
     }
 }

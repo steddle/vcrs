@@ -1,5 +1,5 @@
 {
-    "vcrs": "0.1.0-beta.5",
+    "vcrs": "0.2.0-beta.1",
     "annex": "nl",
     "representative": {
         "name": "Stichting Voorbeeldclaim",
@@ -69,7 +69,7 @@
                 "period": true
             },
             "capture": {
-                "digest": "sha256:5f2b0c6c1f5e3e7a1d6c8b9a0e4f3d2c1b0a9f8e7d6c5b4a3f2e1d0c9b8a7f6e",
+                "fingerprint": "sha256:5f2b0c6c1f5e3e7a1d6c8b9a0e4f3d2c1b0a9f8e7d6c5b4a3f2e1d0c9b8a7f6e",
                 "witnessed": {
                     "by": "bailiff",
                     "on": "2026-09-01",
@@ -81,11 +81,11 @@
     "terms": [
         {
             "id": "t1",
-            "digest": "sha256:0d4f6c2a8e1b3f5a7c9e0b2d4f6a8c1e3b5d7f9a0c2e4b6d8f1a3c5e7b9d0f2a"
+            "fingerprint": "sha256:0d4f6c2a8e1b3f5a7c9e0b2d4f6a8c1e3b5d7f9a0c2e4b6d8f1a3c5e7b9d0f2a"
         }
     ],
     "records": {
         "count": 8,
-        "root": "sha256:c5c5ab8d8c56c7dc71e1b26e22d95968dd938a032ae853a7ea49862a935b3937"
+        "root": "sha256:5d1da910ba01ac0d5325373a4dc0cec0f44c3fbcc885858966e988a411c337b9"
     }
 }

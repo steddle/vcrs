@@ -50,6 +50,6 @@
         "reasons": [
             "not_active"
         ],
-        "digest": "sha256:1ac20ba22a1c2ecc675d409628d124aa4978095ae28db8217acf0bbabaaf580c"
+        "fingerprint": "sha256:1ac20ba22a1c2ecc675d409628d124aa4978095ae28db8217acf0bbabaaf580c"
     }
 }

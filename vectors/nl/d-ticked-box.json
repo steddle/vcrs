@@ -45,6 +45,6 @@
             "not_distinct",
             "unconfirmed_contact"
         ],
-        "digest": "sha256:15e0354b4fb592870192864103fc7451c0cbb00e2c8e991119de4a53f960036f"
+        "fingerprint": "sha256:15e0354b4fb592870192864103fc7451c0cbb00e2c8e991119de4a53f960036f"
     }
 }

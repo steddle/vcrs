@@ -32,7 +32,7 @@
             "evidence": [
                 {
                     "type": "invoice",
-                    "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                    "fingerprint": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
                 }
             ],
             "checked_against": null
@@ -49,6 +49,6 @@
             "not_checked",
             "identity_not_verified"
         ],
-        "digest": "sha256:e8c64c7905721a60a5d90a94e3523529d07570bbd2325e7c9da306f005551007"
+        "fingerprint": "sha256:3c4162101b76c60844e1a5240419f001c9d5c1298766423ecbd5ef81ba3b5aef"
     }
 }

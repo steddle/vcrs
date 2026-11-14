@@ -39,6 +39,6 @@
         "reasons": [
             "no_evidence"
         ],
-        "digest": "sha256:b5e8823016977e3be31bb399f2fe9c1caf22ba95d85a849264efde93d74e5e01"
+        "fingerprint": "sha256:b5e8823016977e3be31bb399f2fe9c1caf22ba95d85a849264efde93d74e5e01"
     }
 }

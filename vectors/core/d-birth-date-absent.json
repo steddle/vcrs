@@ -38,6 +38,6 @@
         "reasons": [
             "not_distinct"
         ],
-        "digest": "sha256:3af664d498af0f50a4e37834fe8a99e7aedf5ad4ba893c4363e3e8dce4be5b07"
+        "fingerprint": "sha256:3af664d498af0f50a4e37834fe8a99e7aedf5ad4ba893c4363e3e8dce4be5b07"
     }
 }

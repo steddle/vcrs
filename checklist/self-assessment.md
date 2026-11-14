@@ -27,8 +27,8 @@ All of Level 1, and:
 
 | # | Question | Core |
 |---:|---|---|
-| 15 | Does every flow capture and every terms version carry a digest? | 5.1, 5.2 |
-| 16 | Does every record carry a digest of its canonical form? | 5.3, 11.3 |
+| 15 | Does every flow capture and every terms version carry a fingerprint? | 5.1, 5.2 |
+| 16 | Does every record carry a fingerprint of its canonical form? | 5.3, 11.3 |
 | 17 | Do we report how the records spread over the class's own facets, beside the class's spread where the source gives it? | 6.3 |
 | 18 | Do we report how many records are grade B or better? | 10 |
 | 19 | Do we regenerate the register at a reference date shortly before each hearing? | 7 |
@@ -41,7 +41,7 @@ All of Level 2, and:
 | # | Question | Core |
 |---:|---|---|
 | 21 | Did a bailiff or a notary witness every version of the sign-up flow? | 5.1 |
-| 22 | Does every evidence document carry a digest the record names? | 5.3 |
+| 22 | Does every evidence document carry a fingerprint the record names? | 5.3 |
 | 23 | Do we report coverage per subgroup, each against a denominator of its own, or state that the class has none? | 6.4 |
 | 24 | Do we report how many records are grade A? | 10 |
 | 25 | Does the auditor run the reproduction test: read-only access to the live system, no export from the operator, every grade and the coverage recomputed, the snapshot root and the manifest matched, a test sign-up through each live flow version? | 8 |

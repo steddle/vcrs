@@ -56,6 +56,6 @@
             "not_opted_in",
             "no_parallel_declaration"
         ],
-        "digest": "sha256:933346e7b5e671c72443baf9cfb2b0eb6741397aa32f22fc943042d9875421f2"
+        "fingerprint": "sha256:933346e7b5e671c72443baf9cfb2b0eb6741397aa32f22fc943042d9875421f2"
     }
 }

@@ -1,8 +1,8 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://vcrs.org/schema/0.1.0-beta.5/export.schema.json",
+    "$id": "https://vcrs.org/schema/0.2.0-beta.1/export.schema.json",
     "title": "VCRS facts export",
-    "description": "A claimant register in the open format of VCRS 0.1.0-beta.5, section 11.1: the facts that set each record's grade, without the names, contact details and documents behind them. Its records keep their pseudonymous identifiers, so for whoever can link them to the source records, the representative first, the export is personal data.",
+    "description": "A claimant register in the open format of VCRS 0.2.0-beta.1, section 11.1: the facts that set each record's grade, without the names, contact details and documents behind them. Its records keep their pseudonymous identifiers, so for whoever can link them to the source records, the representative first, the export is personal data.",
     "type": "object",
     "required": [
         "vcrs",
@@ -22,7 +22,7 @@
     "additionalProperties": false,
     "properties": {
         "vcrs": {
-            "const": "0.1.0-beta.5"
+            "const": "0.2.0-beta.1"
         },
         "annex": {
             "description": "The jurisdiction annex applied, by ISO 3166-1 alpha-2 code in lowercase.",
@@ -316,7 +316,7 @@
             }
         },
         "anchor": {
-            "description": "How this reference date's manifest is anchored in time (section 5.4): the method, its reference and day, the snapshot root, and the manifest's digest, which is what was anchored.",
+            "description": "How this reference date's manifest is anchored in time (section 5.4): the method, its reference and day, the snapshot root, and the manifest's fingerprint, which is what was anchored.",
             "type": "object",
             "required": [
                 "method",
@@ -342,10 +342,10 @@
                     "$ref": "#/$defs/date"
                 },
                 "root": {
-                    "$ref": "#/$defs/digest"
+                    "$ref": "#/$defs/fingerprint"
                 },
                 "manifest": {
-                    "$ref": "#/$defs/digest"
+                    "$ref": "#/$defs/fingerprint"
                 }
             }
         },
@@ -363,10 +363,10 @@
                         "$ref": "#/$defs/date"
                     },
                     "root": {
-                        "$ref": "#/$defs/digest"
+                        "$ref": "#/$defs/fingerprint"
                     },
                     "manifest": {
-                        "$ref": "#/$defs/digest"
+                        "$ref": "#/$defs/fingerprint"
                     }
                 }
             }
@@ -391,10 +391,10 @@
                     "id": {
                         "$ref": "#/$defs/id"
                     },
-                    "digest": {
+                    "fingerprint": {
                         "oneOf": [
                             {
-                                "$ref": "#/$defs/digest"
+                                "$ref": "#/$defs/fingerprint"
                             },
                             {
                                 "type": "null"
@@ -450,7 +450,7 @@
             "format": "date",
             "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         },
-        "digest": {
+        "fingerprint": {
             "type": "string",
             "pattern": "^sha256:[0-9a-f]{64}$"
         },
@@ -529,15 +529,15 @@
                         {
                             "type": "object",
                             "required": [
-                                "digest",
+                                "fingerprint",
                                 "witnessed"
                             ],
                             "additionalProperties": false,
                             "properties": {
-                                "digest": {
+                                "fingerprint": {
                                     "oneOf": [
                                         {
-                                            "$ref": "#/$defs/digest"
+                                            "$ref": "#/$defs/fingerprint"
                                         },
                                         {
                                             "type": "null"

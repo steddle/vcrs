@@ -47,6 +47,6 @@
         "reasons": [
             "identity_not_verified"
         ],
-        "digest": "sha256:41d2e901946b2396c803f19137ffcaf305fb17d64eb24bccb5185198b7f5f631"
+        "fingerprint": "sha256:41d2e901946b2396c803f19137ffcaf305fb17d64eb24bccb5185198b7f5f631"
     }
 }

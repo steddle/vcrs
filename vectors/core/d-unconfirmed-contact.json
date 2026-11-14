@@ -39,6 +39,6 @@
         "reasons": [
             "unconfirmed_contact"
         ],
-        "digest": "sha256:0ae157665173f53f5d120b2fe7544038e5116e6960e2d46f6cae38023881c0f2"
+        "fingerprint": "sha256:0ae157665173f53f5d120b2fe7544038e5116e6960e2d46f6cae38023881c0f2"
     }
 }

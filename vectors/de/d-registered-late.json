@@ -37,7 +37,7 @@
             "evidence": [
                 {
                     "type": "order_confirmation",
-                    "digest": "sha256:4f2b9c0e1d7a6b3c8e5f0a9d2c4b6e8f1a3c5e7d9b0f2a4c6e8d0b2f4a6c8e0d"
+                    "fingerprint": "sha256:4f2b9c0e1d7a6b3c8e5f0a9d2c4b6e8f1a3c5e7d9b0f2a4c6e8d0b2f4a6c8e0d"
                 }
             ],
             "checked_against": null
@@ -58,6 +58,6 @@
         "reasons": [
             "not_opted_in"
         ],
-        "digest": "sha256:1e9361b596aa23268c79a4a7a39e165a2749098596a8cdb0e007b53706115b7a"
+        "fingerprint": "sha256:b9a7a8b8d058ef4f9528a3909f28b94e1eabce213ceb0c588ed8f669d749f662"
     }
 }

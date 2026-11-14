@@ -49,6 +49,6 @@
         "reasons": [
             "register_not_checked"
         ],
-        "digest": "sha256:d61f945873f1e6169683c3cedd3ffe37e790dd69a65a8bfe4b2902e326e23fa6"
+        "fingerprint": "sha256:d61f945873f1e6169683c3cedd3ffe37e790dd69a65a8bfe4b2902e326e23fa6"
     }
 }

@@ -59,6 +59,6 @@
         "reasons": [
             "declared_only"
         ],
-        "digest": "sha256:667934ee22875087d0d2acb504a32f1a7f551a5d8dd31647732c160a6acee237"
+        "fingerprint": "sha256:667934ee22875087d0d2acb504a32f1a7f551a5d8dd31647732c160a6acee237"
     }
 }

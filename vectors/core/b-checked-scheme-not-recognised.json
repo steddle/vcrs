@@ -43,6 +43,6 @@
         "reasons": [
             "scheme_not_recognised"
         ],
-        "digest": "sha256:5623f47340301438047d6cea93e59fa52018fb56c434e925e25eb76374f5cf2b"
+        "fingerprint": "sha256:5623f47340301438047d6cea93e59fa52018fb56c434e925e25eb76374f5cf2b"
     }
 }
