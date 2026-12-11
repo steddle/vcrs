@@ -1,6 +1,6 @@
 # Conformance statement: an example
 
-VCRS 0.2.0-beta.1, core and Annex NL. The [conformance statement](conformance-statement.md) filled in for the example register in [register.json](register.json) and [records.csv](records.csv). The representative, the defendant, the operator, the auditor and the anchor's timestamp are fictional. The figures are the example register's: eight records against a class of 21 000 to 26 000, so its coverage is a fraction of a percent.
+VCRS 0.2.0-beta.2, core and Annex NL. The [conformance statement](conformance-statement.md) filled in for the example register in [register.json](register.json) and [records.csv](records.csv). The representative, the defendant, the operator, the auditor and the anchor's timestamp are fictional. The figures are the example register's: eight records against a class of 21 000 to 26 000, so its coverage is a fraction of a percent.
 
 | | |
 |---|---|
@@ -36,7 +36,7 @@ The example class has no subgroups, and its claim is not split into parts.
 |---|---|
 | Records in the snapshot | 8 |
 | Snapshot root | sha256:5d1da910ba01ac0d5325373a4dc0cec0f44c3fbcc885858966e988a411c337b9 |
-| Manifest | sha256:15e09d91a796bebc05b795ee5b862632c12b34e87b295729d6f9798b4c91b28a |
+| Manifest | sha256:936bdba09f5bbd38436b7a521fd55dd05c6c124517d1206fdb4ac50fe8b550a3 |
 | Anchored by | OpenTimestamps, snapshots/2026-10-12.ots, 2026-10-12 |
 
 ## The independent check
@@ -57,7 +57,7 @@ The same statement, as [`schema/conformance.schema.json`](../schema/conformance.
 
 ```json
 {
-    "vcrs": "0.2.0-beta.1",
+    "vcrs": "0.2.0-beta.2",
     "annex": "nl",
     "level": "verified",
     "draft": false,
@@ -110,7 +110,7 @@ The same statement, as [`schema/conformance.schema.json`](../schema/conformance.
     "membership_not_established": 0,
     "snapshot": {
         "root": "sha256:5d1da910ba01ac0d5325373a4dc0cec0f44c3fbcc885858966e988a411c337b9",
-        "manifest": "sha256:15e09d91a796bebc05b795ee5b862632c12b34e87b295729d6f9798b4c91b28a",
+        "manifest": "sha256:936bdba09f5bbd38436b7a521fd55dd05c6c124517d1206fdb4ac50fe8b550a3",
         "records": 8,
         "anchor": {
             "method": "opentimestamps",

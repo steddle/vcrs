@@ -1,6 +1,6 @@
 # Annex XX: <country> (<regime>)
 
-VCRS 0.2.0-beta.1. Draft for consultation. Not legal advice. Law as read on <date>.
+VCRS 0.2.0-beta.2. Draft for consultation. Not legal advice. Law as read on <date>.
 
 Written by <names>. Reviewed by <counsel admitted in the jurisdiction>, on <date>; until such a review: Not yet reviewed by counsel admitted in <jurisdiction>.
 

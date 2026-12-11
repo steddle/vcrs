@@ -1,0 +1,64 @@
+{
+    "description": "The person ended the mandate to the claimant, which is a renunciation of the adhesion (CPC art. 849-17)",
+    "annex": "fr",
+    "context": {
+        "reference_date": "2027-12-01",
+        "opt_in_terms": [
+            {
+                "opened_on": "2027-03-01",
+                "closed_on": "2027-09-01",
+                "channel": null
+            }
+        ]
+    },
+    "flows": {
+        "f1": {
+            "informs": true,
+            "live_from": "2020-01-01",
+            "live_to": null
+        },
+        "f0": {
+            "informs": false,
+            "live_from": "2020-01-01",
+            "live_to": null
+        }
+    },
+    "record": {
+        "id": "r-0001",
+        "party": "natural",
+        "status": "withdrawn",
+        "status_on": "2027-10-15",
+        "joined_on": "2026-09-01",
+        "flow": "f1",
+        "terms": "t1",
+        "identity": {
+            "name": true,
+            "birth_date": true,
+            "contact_confirmed": true,
+            "verified": null
+        },
+        "membership": {
+            "basis": "checked",
+            "in_class": true,
+            "evidence": [],
+            "checked_against": "defendant's customer file"
+        },
+        "duplicate_of": null,
+        "residence": {
+            "country": "FR",
+            "on": "2026-09-01"
+        },
+        "opt_in": {
+            "on": "2027-07-10",
+            "channel": "representative",
+            "action": "action-1"
+        }
+    },
+    "expected": {
+        "grade": "D",
+        "reasons": [
+            "not_active"
+        ],
+        "fingerprint": "sha256:136e6528772c2310bc24b9f01d9c20af147d0cb270a0055dc8c3f55131171444"
+    }
+}

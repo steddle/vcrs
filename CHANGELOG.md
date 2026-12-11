@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+**Added**
+- Annex FR (action de groupe under article 16 of loi n° 2025-391), each Required item cited to its article or ruling, with its vectors.
+
 ## [0.2.0-beta.1] - 2026-11-14
 
 **Changed**

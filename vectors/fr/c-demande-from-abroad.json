@@ -1,0 +1,63 @@
+{
+    "description": "Resident in Belgium, a demande de réparation received by the claimant inside the term: no text sets another rule for a person abroad (art. 16 III A 1)",
+    "annex": "fr",
+    "context": {
+        "reference_date": "2027-12-01",
+        "opt_in_terms": [
+            {
+                "opened_on": "2027-03-01",
+                "closed_on": "2027-09-01",
+                "channel": null
+            }
+        ]
+    },
+    "flows": {
+        "f1": {
+            "informs": true,
+            "live_from": "2020-01-01",
+            "live_to": null
+        },
+        "f0": {
+            "informs": false,
+            "live_from": "2020-01-01",
+            "live_to": null
+        }
+    },
+    "record": {
+        "id": "r-0001",
+        "party": "natural",
+        "status": "active",
+        "joined_on": "2026-09-01",
+        "flow": "f1",
+        "terms": "t1",
+        "identity": {
+            "name": true,
+            "birth_date": true,
+            "contact_confirmed": true,
+            "verified": null
+        },
+        "membership": {
+            "basis": "declared",
+            "in_class": null,
+            "evidence": [],
+            "checked_against": null
+        },
+        "duplicate_of": null,
+        "residence": {
+            "country": "BE",
+            "on": "2026-09-01"
+        },
+        "opt_in": {
+            "on": "2027-07-10",
+            "channel": "representative",
+            "action": "action-1"
+        }
+    },
+    "expected": {
+        "grade": "C",
+        "reasons": [
+            "declared_only"
+        ],
+        "fingerprint": "sha256:04c865ede827d7d4c62ea9542f6edf3580c93e853c7c8bc618205d2d3fa68bd4"
+    }
+}

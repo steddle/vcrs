@@ -50,6 +50,7 @@ The [self-assessment](checklist/self-assessment.md) is the same list as question
 | Belgium | Action en réparation collective, Livre XVII CDE | [Annex BE](annexes/be.md) |
 | Czech Republic | Hromadné řízení, zákon č. 179/2024 Sb. | [Annex CZ](annexes/cz.md) |
 | Finland | Ryhmäkanne, ryhmäkannelaki 444/2007 | [Annex FI](annexes/fi.md) |
+| France | Action de groupe, loi n° 2025-391, art. 16 | [Annex FR](annexes/fr.md) |
 | Germany | Verbandsklage under the VDuG | [Annex DE](annexes/de.md) |
 | Ireland | Representative action, Act No. 22 of 2023 | [Annex IE](annexes/ie.md) |
 | Italy | Azione di classe and azione rappresentativa | [Annex IT](annexes/it.md) |
@@ -61,7 +62,7 @@ The core's residence rule (4.6) follows the Representative Actions Directive, so
 
 ## Citing
 
-'VCRS 0.2.0-beta.1, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.1>'. A released version stays unchanged at its own address, as core section 13 sets out. [The governance](GOVERNANCE.md) says how versions are released and how to comment.
+'VCRS 0.2.0-beta.2, core and Annex NL, <https://vcrs.org/v/0.2.0-beta.2>'. A released version stays unchanged at its own address, as core section 13 sets out. [The governance](GOVERNANCE.md) says how versions are released and how to comment.
 
 ## Changelog
 

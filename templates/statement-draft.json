@@ -1,5 +1,5 @@
 {
-    "vcrs": "0.2.0-beta.1",
+    "vcrs": "0.2.0-beta.2",
     "annex": "nl",
     "level": "verified",
     "draft": true,
@@ -52,7 +52,7 @@
     "membership_not_established": 0,
     "snapshot": {
         "root": "sha256:5d1da910ba01ac0d5325373a4dc0cec0f44c3fbcc885858966e988a411c337b9",
-        "manifest": "sha256:15e09d91a796bebc05b795ee5b862632c12b34e87b295729d6f9798b4c91b28a",
+        "manifest": "sha256:936bdba09f5bbd38436b7a521fd55dd05c6c124517d1206fdb4ac50fe8b550a3",
         "records": 8,
         "anchor": {
             "method": "opentimestamps",

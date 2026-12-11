@@ -1,6 +1,6 @@
 # Annex NL: the Netherlands (WAMCA)
 
-VCRS 0.2.0-beta.1. Draft for consultation. Not legal advice. Law and rulings as read on 19, 21, 23 and 27 October 2026: statutes from the BWB, rulings from rechtspraak.nl, each quote checked against the publisher's text.
+VCRS 0.2.0-beta.2. Draft for consultation. Not legal advice. Law and rulings as read on 19, 21, 23 and 27 October 2026: statutes from the BWB, rulings from rechtspraak.nl, each quote checked against the publisher's text.
 
 Written by Holly Thackwray and Mischa Sigtermans for Steddle. Not yet reviewed by counsel admitted in the Netherlands.
 
